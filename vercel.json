@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/health",
+      "destination": "/api/news?health=1"
+    },
+    {
+      "source": "/api/news",
+      "destination": "/api/news"
+    },
+    {
+      "source": "/api/article-full",
+      "destination": "/api/article-full"
+    },
+    {
+      "source": "/api/image-proxy",
+      "destination": "/api/image-proxy"
+    },
+    {
+      "source": "/",
+      "destination": "/public/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/public/$1"
+    }
+  ]
+}

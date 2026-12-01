@@ -1,0 +1,17 @@
+# Variables de entorno locales (NUNCA subir claves reales a GitHub)
+.env
+.env.local
+.env.*.local
+
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel y artefactos temporales
+.vercel/
+.vs/
+.DS_Store
+Thumbs.db
+*.log
